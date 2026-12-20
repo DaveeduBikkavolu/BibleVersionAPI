@@ -1,12 +1,12 @@
 [
   {
     "id": 1,
-    "title": "🇮🇳 Independence Day | Holy Bible - Telugu & English",
-    "image": "https://daveedubikkavolu.github.io/BibleVersionAPI/images/img_Independenceday.png",
+    "title": "🎄 Merry Christmas & Happy New Year 2027 | Holy Bible - Telugu & English",
+    "image": "https://daveedubikkavolu.github.io/BibleVersionAPI/images/img_Christmas_NewYear2026.png",
     "actionType": "url",
-    "actionValue": "https://daveedubikkavolu.github.io/BibleVersionAPI/images/img_Independenceday.png",
+    "actionValue": "https://daveedubikkavolu.github.io/BibleVersionAPI/images/img_Christmas_NewYear2026.png",
     "priority": 1,
     "showEveryMinutes": 10,
-    "enable": false
+    "enable": true
   }
 ]
